@@ -1,0 +1,11 @@
+# Dependencies
+node_modules
+
+# Environment Variables
+.env
+
+# Database file (will be created on the server)
+database.db
+
+# Uploaded files (will be created on the server)
+uploads/
